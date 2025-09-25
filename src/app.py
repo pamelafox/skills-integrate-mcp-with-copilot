@@ -74,6 +74,14 @@ activities = {
         "schedule": "Fridays, 4:00 PM - 5:30 PM",
         "max_participants": 12,
         "participants": ["charlotte@mergington.edu", "henry@mergington.edu"]
+    },
+    # Added for issue #6 (Missing Activity: GitHub Skills)
+    # Assumptions: Chose a twice-weekly schedule similar to other activities; no initial participants.
+    "GitHub Skills": {
+        "description": "Project-based program teaching practical coding and collaboration using GitHub (part of certifications initiative)",
+        "schedule": "Mondays and Thursdays, 4:00 PM - 5:00 PM",
+        "max_participants": 25,
+        "participants": []
     }
 }
 
